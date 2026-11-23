@@ -5,6 +5,7 @@
 - [首页](Home)
 - [水印与页码](Stamps)
 - [快捷键](Shortcuts)
+- [标注与框注](Marking)
 - [改字与重排](Text-Editing)
 - [涂黑](Redaction)
 - [加密与口令](Encryption)
